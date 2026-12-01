@@ -25,12 +25,17 @@ Proyecto desarrollado como parte del desafío Front End (TI3V31 · Unidad 1) del
 - Git y GitHub Pages
 
 ## 📁 Estructura
+```
 DesafioWeb/
 ├── index.html
 ├── css/
 │   └── estilos.css
 └── js/
-└── app.js
+    └── app.js
+```
+
+## ▶️ Cómo ejecutarlo
+No necesita instalación: abre `index.html` en el navegador o visita el sitio publicado. Requiere conexión a internet para consultar la PokéAPI.
 
 ## 🔌 APIs utilizadas
 - **PokéAPI** — https://pokeapi.co — datos de pokémon (GET)
